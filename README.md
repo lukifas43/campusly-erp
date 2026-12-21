@@ -1,3 +1,5 @@
+> **Download the complete project:** [Campusly-ERP-Open-Source.zip](Campusly-ERP-Open-Source.zip). Extract it and run the commands below from the extracted `campusly-erp` directory. The frontend, backend, database migrations, and tests are in the archive; the individual source folders are not yet copied into this repository.
+
 # Campusly — School & Institute ERP
 
 **Early-stage open-source demo · MIT License**
